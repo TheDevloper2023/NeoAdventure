@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "#B#",
+        "#T#",
+        "#B#"
+    ],
+    "key": {
+        "#": "minecraft:spectral_arrow",
+        "T": "minecraft:tnt",
+        "B": "minecraft:blaze_rod"
+    },
+    "result": {
+        "id": "minecraft:tipped_arrow",
+        "count": 3,
+        "components": {
+            "potion_contents": {
+                "custom_color": 11160366,
+                "potion":"minecraft:water",
+                "custom_name": "TNT arrow"
+            }
+        }
+    }
+}

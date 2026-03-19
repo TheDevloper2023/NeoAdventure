@@ -15,8 +15,8 @@
         "components": {
             "potion_contents": {
                 "custom_color": 14368832,
-                "potion":"minecraft:water"
-                
+                "potion":"minecraft:water",
+                "custom_name": "TNT arrow"
             }
         }
     }
