@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        "#T#",
+        "###"
+    ],
+    "key": {
+        "#": "minecraft:arrow",
+        "T": "minecraft:tnt"
+    },
+    "result": {
+        "id": "minecraft:tipped_arrow",
+        "count": 8,
+        "components": {
+            "potion_contents": {
+                "custom_color": 14368832,
+                "potion":"minecraft:water"
+                
+            }
+        }
+    }
+}
