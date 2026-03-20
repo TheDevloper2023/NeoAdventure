@@ -1,2 +1,4 @@
 function neoadventure:projectiles/tnt_arrow
 function neoadventure:projectiles/charged_tnt_arrow
+function neoadventure:projectiles/smokebomb_arrow
+function neoadventure:projectiles/charged_smokebomb_arrow

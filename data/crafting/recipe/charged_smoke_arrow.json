@@ -1,0 +1,25 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "# F",
+        " S ",
+        "F #"
+
+    ],
+    "key": {
+      "#": "minecraft:glowstone",
+      "F": "minecraft:fire_charge",
+      "S": "minecraft:spectral_arrow"
+    },
+    "result": {
+        "id": "minecraft:tipped_arrow",
+        "count": 8,
+        "components": {
+            "potion_contents": {
+                "custom_color": 11908533,
+                "potion":"minecraft:water",
+                "custom_name": "Charged smoke arrow"
+            }
+        }
+    }
+}

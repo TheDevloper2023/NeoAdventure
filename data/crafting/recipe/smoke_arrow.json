@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "# G",
+        " A ",
+        "G #"
+    ],
+    "key": {
+       "#": "minecraft:glowstone_dust",
+       "G": "minecraft:gunpowder",
+       "A": "minecraft:arrow"
+    },
+    "result": {
+        "id": "minecraft:tipped_arrow",
+        "count": 8,
+        "components": {
+            "potion_contents": {
+                "custom_color": 14935011,
+                "potion":"minecraft:water",
+                "custom_name": "Smoke arrow"
+            }
+        }
+    }
+}
